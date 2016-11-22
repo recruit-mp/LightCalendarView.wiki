@@ -39,4 +39,4 @@ Use the implemented `Accent` class to decorate each day.
 ## Result
 When implemented like the one above, you should see the custom accent resulting like this:
 
-![UML](https://github.com/recruit-mp/light-calendarview/wiki/images/custom_accent_result.png)
+![UML](https://github.com/recruit-mp/LightCalendarView/wiki/images/custom_accent_result.png)
